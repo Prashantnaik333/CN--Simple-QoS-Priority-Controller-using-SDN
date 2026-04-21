@@ -1,0 +1,12 @@
+Topology Used: Single Switch Topology
+
+Hosts:
+h1, h2, h3
+
+Switch:
+s1 (Open vSwitch)
+
+Reason:
+- Simple and clear for QoS demonstration
+- Easy to observe flow behavior
+- Suitable for academic experiment
